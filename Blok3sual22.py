@@ -1,0 +1,11 @@
+a_str=input("Ededi daxil edin: ")
+b_str=input("Ededi daxil edin: ")
+a=float(a_str)
+b=int(b_str)
+print("Ededlerin cemi: ", a+b)
+print("Ededlerin hasili: ", a*b)
+print("Ededlerin ferqi: ", a-b)
+print("Ededlerin bolunmesi: ", a/b)
+print("Ededlerin kvadrati: ", a**2, b**2)
+print("qaliq: ", a%b)
+
